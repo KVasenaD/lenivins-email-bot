@@ -1,0 +1,9 @@
+{
+  "name": "lenivins-email-bot",
+  "version": "1.0.0",
+  "description": "Telegram-бот для записи email в Google Таблицу через Google Apps Script",
+  "scripts": {
+    "test": "node --test"
+  },
+  "private": true
+}

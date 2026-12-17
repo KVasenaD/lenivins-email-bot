@@ -1,0 +1,24 @@
+# Local IDE files and the generated WebStorm starter
+.idea/
+.vscode/
+*.iml
+/index.js
+.DS_Store
+
+# Local test output
+node_modules/
+coverage/
+*.log
+
+# Local configuration, Apps Script deployment and credentials
+.env
+.env.*
+!.env.example
+.clasp*.json
+.clasprc*
+credentials*.json
+client_secret*.json
+service-account*.json
+secrets.*
+*.pem
+*.key
